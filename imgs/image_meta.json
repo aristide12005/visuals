@@ -1,0 +1,272 @@
+[
+  {
+    "query": "a professional fashion photography sample",
+    "image_info": {
+      "url": "https://www.joelenton.com/wp-content/uploads/2018/06/Fashion-Photography-Sample-large-2-1280x853.jpg.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 126044,
+      "width": 1280,
+      "height": 853,
+      "total_pixels": 1091840,
+      "basic_score": 0.9461317792132093,
+      "file_name": "fashion_sample_5.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a professional fashion photography sample",
+    "image_info": {
+      "url": "https://cdn.fstoppers.com/styles/large-16-9/s3/lead/2024/03/fashionshootbasics_korbinbielski.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 295112,
+      "width": 1184,
+      "height": 670,
+      "total_pixels": 793280,
+      "basic_score": 0.9351778662537233,
+      "file_name": "fashion_sample_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a professional fashion photography sample",
+    "image_info": {
+      "url": "https://shotkit.com/wp-content/uploads/2020/09/HighFashion.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 83273,
+      "width": 869,
+      "height": 580,
+      "total_pixels": 504020,
+      "basic_score": 0.8563383771528323,
+      "file_name": "fashion_sample_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a professional product photography sample of a watch",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/6256995755a7ea0a3d8fbd11/641df7fd83c29f860056f2e5_oblsk%20watch%2019%20(1).jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 510401,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9569501164036637,
+      "file_name": "product_sample_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a professional product photography sample of a watch",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/6256995755a7ea0a3d8fbd11/660aa8406e2b1e2f37ae1fa7_Hand_Model_Test_0006_7%201.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 283971,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9428029523319146,
+      "file_name": "product_sample_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a professional product photography sample of a watch",
+    "image_info": {
+      "url": "https://www.joelenton.com/wp-content/uploads/2022/05/Watch-ladies-Steltman-on-white-1280x854.jpg.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 22372,
+      "width": 1280,
+      "height": 854,
+      "total_pixels": 1093120,
+      "basic_score": 0.9358250519445575,
+      "file_name": "product_sample_6.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a high-quality professional portrait photo for demonstration",
+    "image_info": {
+      "url": "https://www.thephotoargus.com/wp-content/uploads/2018/06/flowerportrait01.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 59700,
+      "width": 684,
+      "height": 1024,
+      "total_pixels": 700416,
+      "basic_score": 0.8832765844800338,
+      "file_name": "portrait_sample_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a high-quality professional portrait photo for demonstration",
+    "image_info": {
+      "url": "http://sharpfocusphoto.com/wp-content/uploads/2020/08/DSC_0275.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 270969,
+      "width": 532,
+      "height": 726,
+      "total_pixels": 386232,
+      "basic_score": 0.8412226618431545,
+      "file_name": "portrait_sample_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a high-quality professional portrait photo for demonstration",
+    "image_info": {
+      "url": "https://www.thephotoargus.com/wp-content/uploads/2018/03/portrait21.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 36273,
+      "width": 800,
+      "height": 533,
+      "total_pixels": 426400,
+      "basic_score": 0.8280641828161878,
+      "file_name": "portrait_sample_2.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a scenic landscape photo for visual portfolio",
+    "image_info": {
+      "url": "https://www.ephotozine.com/articles/71-amazing-examples-of-landscape-photography--26838/images/xlg_lrg_185834_1400173414.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 245186,
+      "width": 1000,
+      "height": 667,
+      "total_pixels": 667000,
+      "basic_score": 0.9113199865276981,
+      "file_name": "landscape_sample_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a scenic landscape photo for visual portfolio",
+    "image_info": {
+      "url": "https://d1hjkbq40fs2x4.cloudfront.net/2017-12-12/files/eos-6d-mark-ii-sample-image_1723-1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 178131,
+      "width": 1024,
+      "height": 683,
+      "total_pixels": 699392,
+      "basic_score": 0.911122860221134,
+      "file_name": "landscape_sample_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a scenic landscape photo for visual portfolio",
+    "image_info": {
+      "url": "https://content.paulreiffer.com/wp-content/uploads/2024/09/Landscape-Photography-Iceland-Highlands-Laugavegur-iPhone-15-Pro-Max-Review-Paul-Reiffer-Photographer-Apple-Example-Sample-IMG_4007.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 276151,
+      "width": 1480,
+      "height": 987,
+      "total_pixels": 1460760,
+      "basic_score": 0.9008595463029405,
+      "file_name": "landscape_sample_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a beautiful wedding photo sample for portfolio",
+    "image_info": {
+      "url": "https://www.stewalkerphotography.com/wp-content/uploads/2024/12/Best-Wedding-Photos-2025-Stephen-Walker165-800x1200.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 197285,
+      "width": 800,
+      "height": 1200,
+      "total_pixels": 960000,
+      "basic_score": 0.9146229927802539,
+      "file_name": "wedding_sample_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a beautiful wedding photo sample for portfolio",
+    "image_info": {
+      "url": "https://caitlinandluke.com/wp-content/uploads/2021/09/Cantigny-Park-Wedding-Photos-Caitlin-and-Luke-Wheaton-IL-Wedding-Photographers_2402-1024x685.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 169835,
+      "width": 1024,
+      "height": 685,
+      "total_pixels": 701440,
+      "basic_score": 0.9106823675061281,
+      "file_name": "wedding_sample_2.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "a beautiful wedding photo sample for portfolio",
+    "image_info": {
+      "url": "https://wrhphotography.com/wp-content/uploads/2017/01/Deep-Cut-Gardens-Wedding-Portrait-Photo.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 126077,
+      "width": 1350,
+      "height": 632,
+      "total_pixels": 853200,
+      "basic_score": 0.8980215613692658,
+      "file_name": "wedding_sample_3.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "an event photography sample image",
+    "image_info": {
+      "url": "https://s.studiobinder.com/wp-content/uploads/2021/04/Event-photography-examples.jpg?resolution=2560,1",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 116542,
+      "width": 1140,
+      "height": 760,
+      "total_pixels": 866400,
+      "basic_score": 0.928308977626097,
+      "file_name": "event_sample_3.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "an event photography sample image",
+    "image_info": {
+      "url": "https://ubersnap.com/wp-content/uploads/2022/02/event-photography-shot-list.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 176512,
+      "width": 960,
+      "height": 640,
+      "total_pixels": 614400,
+      "basic_score": 0.8937899458570301,
+      "file_name": "event_sample_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "an event photography sample image",
+    "image_info": {
+      "url": "https://ubersnap.com/wp-content/uploads/2022/02/couple-dancing-in-ballroom.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 85518,
+      "width": 960,
+      "height": 641,
+      "total_pixels": 615360,
+      "basic_score": 0.884431770831983,
+      "file_name": "event_sample_4.jpg"
+    },
+    "llm_score": null
+  }
+]
